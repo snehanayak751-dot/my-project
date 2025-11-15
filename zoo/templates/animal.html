@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>
+            {{title}}
+        </title>
+    </head>
+    <body>
+        <center>
+            <h1 style="background-color: darkgoldenrod;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-" ></h1><b>animal</b> </h1>
+            <h2 style="font-family: cursive; font-size: 70px;color:purple;background-color:bisque;border: 10px rgb(16, 16, 16) solid" >
+                {{title}} 
+            </h2>
+            <div>
+                 
+                <img 
+                style="width: 70%;height: 50%;border: 10px black solid;"
+                src="{{image}}">
+            
+            </div>
+            
+        </center>
+        <div style="background-color: bisque;color: black;font-size: 35px;">
+        <center><h2></b>{{title}}</b></h2></center>
+        <p>title:<b>{{title}}</b></p>
+        <p>age:<b>{{age}}</b></p>
+        <p>food:<b>{{food}}</b></p>
+        <p>place:<b>{{place}}</b></p>
+        <p>donatedby:<b>{{donatedby}}</b></p>
+        
+        {% if donate %}
+         <button>donate</button>
+         {% else %}
+         <button>not available</button>
+           {% endif %}
+        </div>
+
+        
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>
+            tiger
+        </title>
+    </head>
+    <body>
+        <centre>
+            <div>
+                 <h1 style="background-color: darkgoldenrod;font-family: cursive;"><b>the bengal TIGER</b></h1>
+                <img 
+                style="width: 70%;height: 50%;border: 10px black solid;"
+                src="{{image}}">
+            </div>
+            <h1 style="font-family: cursive; font-size: 60px;color:purple">
+                {{title}}
+            </h1>
+        </centre>
+        <div style="background-color: bisque;color: black;">
+        <h2></b>tiger</b></h2>
+        <p>title:<b>{{title}}</b></p>
+        <p>description:<b>{{description}}</b></p>
+        <p>age:<b>{{age}}</b></p>
+        <p>food:<b>{{food}}</b></p>
+        <p>place:<b>{{place}}</b></p>
+        {% if donate %}
+         <button>donate</button>
+         {% else %}
+         <button>not available</button>
+           {% endif %}
+        </div>
+
+        
+    </body>
+</html>
